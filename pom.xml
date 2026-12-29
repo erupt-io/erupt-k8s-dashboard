@@ -22,7 +22,7 @@
 
     <properties>
         <java.version>17</java.version>
-        <erupt.version>2.4.0</erupt.version>
+        <erupt.version>2.5.0</erupt.version>
     </properties>
 
     <dependencies>
